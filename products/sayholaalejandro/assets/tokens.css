@@ -1,0 +1,13 @@
+/* SayHolaAlejandro — design tokens v2 (2026-12-12).
+   Fonte de verdade: o tablero original. Só as 6 cores do tablero e Public Sans (SIL OFL 1.1). */
+:root {
+  --sha-azul: #2563EB;     /* logo, ação, fundos de marca · branco 5,17:1 */
+  --sha-gelo: #F5F8FC;     /* fundo padrão · azul 4,85:1 · marinho 13,73:1 */
+  --sha-marinho: #1E293B;  /* texto e contraste · amarelo 10,62:1 */
+  --sha-amarelo: #F9D97C;  /* acento · marinho 10,62:1 */
+  --sha-rosa: #EFC7CA;     /* acento · marinho 9,54:1 · azul 3,37:1 só títulos grandes */
+  --sha-verde: #BED5AE;    /* acento · marinho 9,28:1 */
+  --sha-font: "Public Sans", system-ui, sans-serif;
+  --sha-weight-display: 900; --sha-weight-title: 800; --sha-weight-strong: 600; --sha-weight-text: 400;
+  --sha-radius: 28px;      /* proposta */
+}

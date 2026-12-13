@@ -1,0 +1,7 @@
+Maven Pro
+Copyright 2011 The Maven Pro Project Authors (http://www.vissol.co.uk/mavenpro/)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+Full text: https://openfontlicense.org/open-font-license-official-text/
+
+Lato (texto do case) is also SIL OFL 1.1 and loads from Google Fonts.

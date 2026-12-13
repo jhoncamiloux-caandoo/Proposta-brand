@@ -1,0 +1,18 @@
+/* Bonitour Viagens: tokens (fonte: guideline oficial e EPS, 2020) */
+:root {
+  --bonitour-roxo: #5C6EE3;        /* principal, PMS 2130 C */
+  --bonitour-cinza: #4C4C4C;       /* principal, PMS 2336 C */
+  --bonitour-verde-folha: #01757E; /* secundária, PMS 7714 C */
+  --bonitour-verde-agua: #53D3C3;  /* secundária, PMS 3533 C */
+  --bonitour-verde-claro: #A5D882; /* secundária, PMS 359 C */
+  --bonitour-amarelo: #FFD878;     /* secundária, PMS 2005 C */
+  --bonitour-azul-escuro: #105B99; /* secundária, PMS 2133 C */
+  --bonitour-marrom: #914A49;      /* secundária, PMS 4056 C */
+  --bonitour-laranja: #F9762D;     /* secundária, PMS 1575 C */
+  --bonitour-coral: #FF7976;       /* secundária, PMS 170 C */
+  --bonitour-rosa-pessego: #FFD7D7;/* secundária, PMS 706 C */
+  --bonitour-violeta: #C08FEA;     /* secundária, PMS 2572 C */
+  --bonitour-roxo-fundo: #4555C8;  /* apoio proposto: fundo com texto branco 6,2:1 */
+  --bonitour-font-display: "Maven Pro", system-ui, sans-serif; /* SIL OFL */
+  --bonitour-font-text: "Lato", system-ui, sans-serif;         /* SIL OFL */
+}

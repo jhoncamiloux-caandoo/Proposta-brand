@@ -1,0 +1,37 @@
+/* Binamik — tema do case.
+   Fonte de verdade: os SVGs originais do logo e as cores do site (binamik.com.br, dez/2026).
+   Cores: turquesa, petróleo e grafite do logo + turquesa escuro e azul do site.
+   Tipografia: Space Grotesk (títulos) + Inter (texto), as duas SIL OFL, as mesmas do site. */
+
+@font-face { font-family: "Space Grotesk"; src: url("../typography/fonts/SpaceGrotesk-wght.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../typography/fonts/Inter-wght.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+
+:root {
+  /* paleta */
+  --turquesa: #1ED6BB;
+  --petroleo: #005670;
+  --grafite: #2D2D2D;
+  --teal: #0096A2;
+  --azul: #4D4DFF;
+  --neve: #F7FAFB;
+
+  /* papéis */
+  --c-bg: var(--neve);
+  --c-surface: #FFFFFF;
+  --c-ink: var(--grafite);
+  --c-ink-2: #474F55;
+  --c-ink-3: #5E676D;
+  --c-line: rgba(45, 45, 45, .13);
+  --c-accent: var(--petroleo);
+  --c-on-accent: #FFFFFF;
+  --c-dark: var(--petroleo);
+  --c-on-dark: #FFFFFF;
+  --c-spark: var(--turquesa);
+
+  --b-display: "Space Grotesk", system-ui, sans-serif;
+  --b-text: "Inter", system-ui, sans-serif;
+  --f-display: var(--g-display); --f-text: var(--g-text); /* Guideline global */
+  --display-wght: 700;
+  --display-opsz: auto;
+  --radius: 20px;
+}

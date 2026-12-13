@@ -1,0 +1,10 @@
+/* Pousada Girassol: tokens (fonte: logo do site e vetor original do G, dez/2026) */
+:root {
+  --girassol-laranja: #F69F3C; /* logo, símbolo */
+  --girassol-verde: #24554D;   /* logo, nome */
+  --girassol-creme: #FFF4E2;   /* apoio proposto */
+  --girassol-areia: #FBF6EE;   /* fundo proposto */
+  --girassol-tinta: #22302C;   /* texto proposto */
+  --girassol-font-display: "Montserrat", system-ui, sans-serif; /* SIL OFL */
+  --girassol-font-text: "Open Sans", system-ui, sans-serif;     /* SIL OFL */
+}

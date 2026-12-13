@@ -1,0 +1,38 @@
+/* Bonitour Viagens: tema do case.
+   Fonte de verdade: guideline oficial (PDF) e logotipo oficial (EPS, 2020).
+   Cores do guideline: Roxo e Cinza escuro (principais), Verde água, Amarelo e Coral (secundárias usadas aqui).
+   Roxo profundo, Lilás e Névoa são apoio proposto, derivados do roxo, para fundos com texto pequeno.
+   Tipografia do guideline: Maven Pro (títulos) e Lato (textos), as duas SIL OFL. */
+
+@font-face { font-family: "Maven Pro"; src: url("../typography/fonts/MavenPro-VariableFont_wght.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+
+:root {
+  --roxo: #5C6EE3;
+  --cinza: #4C4C4C;
+  --agua: #53D3C3;
+  --amarelo: #FFD878;
+  --coral: #FF7976;
+  --verde-folha: #01757E;
+  --roxo-fundo: #4555C8;
+  --lilas: #EEF0FC;
+  --nevoa: #F6F7FC;
+
+  --c-bg: var(--nevoa);
+  --c-surface: #FFFFFF;
+  --c-ink: var(--cinza);
+  --c-ink-2: #555555;
+  --c-ink-3: #666666;
+  --c-line: rgba(76, 76, 76, .13);
+  --c-accent: var(--roxo-fundo);
+  --c-on-accent: #FFFFFF;
+  --c-dark: var(--roxo-fundo);
+  --c-on-dark: #FFFFFF;
+  --c-spark: var(--amarelo);
+
+  --b-display: "Maven Pro", system-ui, sans-serif;
+  --b-text: "Lato", system-ui, sans-serif;
+  --f-display: var(--g-display); --f-text: var(--g-text); /* Guideline global */
+  --display-wght: 700;
+  --display-opsz: auto;
+  --radius: 22px;
+}

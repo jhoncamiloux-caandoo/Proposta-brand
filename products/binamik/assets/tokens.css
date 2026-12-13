@@ -1,0 +1,11 @@
+/* Binamik — tokens (fonte: SVG original do logo + CSS do site, dez/2026) */
+:root {
+  --binamik-turquesa: #1ED6BB;   /* logo */
+  --binamik-petroleo: #005670;   /* logo */
+  --binamik-grafite: #2D2D2D;    /* logo */
+  --binamik-turquesa-escuro: #0096A2; /* site */
+  --binamik-azul: #4D4DFF;       /* site */
+  --binamik-neve: #F7FAFB;       /* site, fundo */
+  --binamik-font-display: "Space Grotesk", system-ui, sans-serif; /* SIL OFL */
+  --binamik-font-text: "Inter", system-ui, sans-serif;            /* SIL OFL */
+}

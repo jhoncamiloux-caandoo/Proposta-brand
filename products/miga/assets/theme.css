@@ -1,0 +1,40 @@
+/* Miga: tema do case.
+   Cores e fontes decididas em strategy/estrategia.md: Creme manteiga e Azul Miga mandam, Azul noite no texto,
+   Gema só nas migalhas e etiquetas, Caramelo só na comida. Modak (só o logo), Fredoka (títulos), Pacifico (frases) e Figtree (texto), todas SIL OFL. */
+
+@font-face { font-family: "Figtree"; src: url("../typography/fonts/figtree-variable.ttf") format("truetype"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("../typography/fonts/fredoka-variable.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Pacifico"; src: url("../typography/fonts/pacifico-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Modak"; src: url("../typography/fonts/modak-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+
+:root {
+  --azul: #2340C8;
+  --noite: #13205F;
+  --creme: #FBF1DE;
+  --creme-2: #F3E4C6;
+  --gema: #F6D77A;
+  --caramelo: #D9893C;
+
+  --c-bg: var(--creme);
+  --c-surface: #FFFBF3;
+  --c-ink: var(--noite);
+  --c-ink-2: #2A3570;
+  --c-ink-3: #4A5285;
+  --c-line: rgba(19, 32, 95, .14);
+  --c-accent: var(--azul);
+  --c-on-accent: var(--creme);
+  --c-dark: var(--azul);
+  --c-on-dark: var(--creme);
+  --c-spark: var(--gema);
+
+  --b-display: "Fredoka", "Figtree", system-ui, sans-serif;
+  --b-text: "Figtree", system-ui, sans-serif;
+  --f-logo: "Modak", "Figtree", sans-serif;
+  --f-script: "Pacifico", cursive;
+  --f-display: var(--g-display); --f-text: var(--g-text); /* Guideline global */
+  --display-wght: 700;
+  --display-opsz: auto;
+  --radius: 22px;
+}
+/* palavra que muda de cor no banner (sobre o azul): gema, creme, creme-2 */
+.hero__title em { --cy1: #F6D77A; --cy2: #FBF1DE; --cy3: #F3E4C6; }

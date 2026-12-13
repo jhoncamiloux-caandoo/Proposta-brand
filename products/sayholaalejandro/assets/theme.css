@@ -1,0 +1,36 @@
+/* SayHolaAlejandro — tema do case.
+   Fonte de verdade: o tablero original da marca.
+   Cores: as 6 do tablero, sem acréscimos. Tipografia: só Public Sans (OFL). */
+
+@font-face { font-family: "Public Sans"; src: url("../typography/fonts/PublicSanswght.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Public Sans"; src: url("../typography/fonts/PublicSans-Italicwght.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+
+:root {
+  /* paleta do tablero */
+  --azul: #2563EB;
+  --rosa: #EFC7CA;
+  --verde: #BED5AE;
+  --amarelo: #F9D97C;
+  --marinho: #1E293B;
+  --gelo: #F5F8FC;
+
+  /* papéis */
+  --c-bg: var(--gelo);
+  --c-surface: #FFFFFF;
+  --c-ink: var(--marinho);
+  --c-ink-2: #3B465A;
+  --c-ink-3: #56627A;
+  --c-line: rgba(30, 41, 59, .14);
+  --c-accent: var(--azul);
+  --c-on-accent: #FFFFFF;
+  --c-dark: var(--marinho);
+  --c-on-dark: var(--gelo);
+  --c-spark: var(--amarelo);
+
+  --b-display: "Public Sans", system-ui, sans-serif;
+  --b-text: "Public Sans", system-ui, sans-serif;
+  --f-display: var(--g-display); --f-text: var(--g-text); /* Guideline global */
+  --display-wght: 700;
+  --display-opsz: auto;
+  --radius: 28px;
+}

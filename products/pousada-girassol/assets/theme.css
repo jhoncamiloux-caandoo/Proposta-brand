@@ -1,0 +1,37 @@
+/* Pousada Girassol: tema do case.
+   Fonte de verdade: o vetor original do G-girassol e as cores do logo (PNG do site, dez/2026).
+   Cores: laranja e verde do logo. Creme e tinta são apoio proposto, derivados delas.
+   Tipografia: Montserrat (a fonte do nome no logo) + Open Sans (a do site), as duas SIL OFL. */
+
+@font-face { font-family: "Montserrat"; src: url("../typography/fonts/montserrat-300.ttf") format("truetype"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("../typography/fonts/montserrat-regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("../typography/fonts/montserrat-500.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("../typography/fonts/montserrat-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("../typography/fonts/montserrat-700.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+:root {
+  --laranja: #F69F3C;
+  --verde: #24554D;
+  --creme: #FFF4E2;
+  --areia: #FBF6EE;
+  --tinta: #22302C;
+
+  --c-bg: var(--areia);
+  --c-surface: #FFFFFF;
+  --c-ink: var(--tinta);
+  --c-ink-2: #46524E;
+  --c-ink-3: #5D6964;
+  --c-line: rgba(34, 48, 44, .13);
+  --c-accent: var(--verde);
+  --c-on-accent: #FFFFFF;
+  --c-dark: var(--verde);
+  --c-on-dark: #FFFFFF;
+  --c-spark: var(--laranja);
+
+  --b-display: "Montserrat", system-ui, sans-serif;
+  --b-text: "Open Sans", system-ui, sans-serif;
+  --f-display: var(--g-display); --f-text: var(--g-text); /* Guideline global */
+  --display-wght: 700;
+  --display-opsz: auto;
+  --radius: 22px;
+}
