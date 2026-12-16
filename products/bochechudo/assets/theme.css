@@ -1,0 +1,13 @@
+/* Bochechudo: tema do case. Vermelho, creme e rosa chapados; chocolate só no texto.
+   Bagel Fat One (logo, títulos e frases) e Outfit (texto), as duas SIL OFL. */
+@font-face { font-family: "Bagel Fat One"; src: url("../typography/fonts/bagel-fat-one-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Outfit"; src: url("../typography/fonts/outfit-variable.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+:root {
+  --vermelho: #E3170A; --creme: #FFF3DC; --rosa: #FF9DB8; --choco: #3A0805;
+  --c-bg: var(--creme); --c-surface: #FFFAF0; --c-ink: var(--choco); --c-ink-2: #5A1E18; --c-ink-3: #7A3A32;
+  --c-line: rgba(58, 8, 5, .16); --c-accent: var(--vermelho); --c-on-accent: #FFFFFF; --c-dark: var(--choco); --c-on-dark: var(--creme); --c-spark: var(--rosa);
+  --b-display: "Bagel Fat One", "Arial Black", sans-serif; --b-text: "Outfit", system-ui, sans-serif;
+  --f-display: var(--g-display); --f-text: var(--g-text);
+  --display-wght: 700; --display-opsz: auto; --radius: 22px;
+  --xadrez: conic-gradient(var(--vermelho) 25%, var(--creme) 0 50%, var(--vermelho) 0 75%, var(--creme) 0);
+}
