@@ -1,0 +1,11 @@
+/* Linguarudo: tema do case. Uma tinta (molho) sobre um papel (massa). Nenhum outro tom: a página inteira segue a regra da marca.
+   Titan One (nome, frases, sabores) e Gabarito (texto), as duas SIL OFL. */
+@font-face { font-family: "Titan One"; src: url("../typography/fonts/titan-one.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Gabarito"; src: url("../typography/fonts/gabarito-variable.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+:root {
+  --molho: #C81A26; --massa: #F3E6C8;
+  --c-bg: var(--massa); --c-surface: var(--massa); --c-ink: var(--molho); --c-ink-2: var(--molho); --c-ink-3: var(--molho);
+  --c-line: var(--molho); --c-accent: var(--molho); --c-on-accent: var(--massa); --c-dark: var(--molho); --c-on-dark: var(--massa); --c-spark: var(--massa);
+  --b-display: "Titan One", "Arial Black", sans-serif; --b-text: "Gabarito", system-ui, sans-serif;
+  --f-display: var(--g-display); --f-text: var(--g-text); --display-wght: 800; --display-opsz: auto; --radius: 0px; --fio: 4px solid var(--c-ink);
+}

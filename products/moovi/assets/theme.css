@@ -1,0 +1,9 @@
+/* Moovi: tema do case. Papel, tinta e lilás. Outfit (SIL OFL) em tudo. */
+@font-face { font-family: "Outfit"; src: url("../fonts/outfit.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+:root {
+  --papel: #F8F6F2; --tinta: #2B2530; --lilas: #B3A1EC; --firme: #8F79DB; --nevoa: #DDD8F2; --areia: #D9D4CC; --cinza: #ECE8E1;
+  --c-bg: var(--papel); --c-surface: var(--cinza); --c-ink: var(--tinta); --c-ink-2: #4C4553; --c-ink-3: #5E5666;
+  --c-line: #2b253026; --c-accent: var(--tinta); --c-on-accent: var(--papel); --c-dark: var(--tinta); --c-on-dark: var(--papel); --c-spark: var(--lilas);
+  --b-display: "Outfit", system-ui, sans-serif; --b-text: "Outfit", system-ui, sans-serif;
+  --f-display: var(--b-display); --f-text: var(--b-text); --display-wght: 600; --display-opsz: auto; --radius: 0px;
+}

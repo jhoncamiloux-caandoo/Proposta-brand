@@ -43,10 +43,11 @@
   .stage__card:hover { transform: translateY(-4px); background: rgba(255,255,255,.18); }
   .stage__card b { display: block; font: 700 clamp(44px, 5vw, 80px)/1 var(--f-display); letter-spacing: -.04em; }
   .stage__card span { font-size: var(--fs-small); opacity: .85; }
-  .stage__logos { display: flex; gap: 14px; align-items: center; margin-top: 16px; overflow: hidden; }
-  .stage__logos span { flex: 1 1 0; height: 96px; border-radius: 20px; background: #fff; display: grid; place-items: center; padding: 14px; transition: transform var(--t-mid) var(--ease-out); }
+  .stage__logos { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 16px; }
+  .stage__logos span { flex: 1 1 17%; height: 96px; border-radius: 20px; background: #fff; display: grid; place-items: center; padding: 14px; transition: transform var(--t-mid) var(--ease-out); }
   .stage__logos span:hover { transform: translateY(-4px) rotate(-1.5deg); }
   .stage__logos img { max-height: 60px; max-width: 100%; width: auto; }
+  .stage__logos img[src*="moovi"] { max-height: 40px; }
   /* cabeçalho de seção */
   .p-head { margin-bottom: var(--s-8); }
   .p-head .eyebrow { max-width: none; display: inline-flex; gap: 8px; align-items: center; }
@@ -219,8 +220,8 @@
       </div>
       <div class="stage">
         <div class="stage__grid">
-          <div class="stage__card"><b>5</b><span>marcas com case publicado</span></div>
-          <div class="stage__card"><b>15</b><span>seções em cada brandbook</span></div>
+          <div class="stage__card"><b>9</b><span>marcas com case publicado</span></div>
+          <div class="stage__card"><b>12+</b><span>seções em cada brandbook</span></div>
           <div class="stage__card"><b>3</b><span>pacotes, do logo ao site</span></div>
           <div class="stage__card"><b>1</b><span>pessoa do começo ao fim</span></div>
         </div>
@@ -230,6 +231,10 @@
           <span><img src="products/bonitour/assets/logo/horizontal.svg" alt=""></span>
           <span><img src="products/binamik/assets/logo/horizontal.svg" alt=""></span>
           <span><img src="products/sayholaalejandro/assets/logo/horizontal.png" alt=""></span>
+          <span><img src="products/bochechudo/assets/logo/principal.svg" alt=""></span>
+          <span><img src="products/estica/assets/logo/principal.svg" alt=""></span>
+          <span><img src="products/linguarudo/assets/logo/principal.svg" alt=""></span>
+          <span><img src="products/moovi/logo/moovi-logo.svg" alt=""></span>
         </div>
       </div>
     </div>
@@ -255,7 +260,7 @@
       <div class="p-head">
         <p class="eyebrow">02 · Cases</p>
         <h2 class="sec-title">Veja o que <em>você recebe</em>.</h2>
-        <p class="lede">Cada case é o brandbook entregue, com as mesmas 15 seções. Clique em um e navegue como se fosse a sua marca: é isso que você recebe no fim.</p>
+        <p class="lede">Cada case é um brandbook completo, do contexto ao guia de uso. Os quatro últimos são marcas conceituais, criadas do zero, do nome à roupa. Clique em um e navegue como se fosse a sua marca: é isso que você recebe no fim.</p>
       </div>
       <div class="showcase">
         <a class="show show--hero" href="products/miga/index.html">
@@ -277,6 +282,22 @@
         <a class="show" href="products/sayholaalejandro/index.html">
           <span class="show__frame"><span class="show__bar" aria-hidden="true"><i></i><i></i><i></i><em>SayHolaAlejandro</em></span><span class="show__shot"><img src="assets/previews/sayholaalejandro.webp" alt="Abertura do case SayHolaAlejandro" loading="lazy" width="1200" height="750"></span></span>
           <span class="show__info"><span class="show__logo"><img src="products/sayholaalejandro/assets/logo/horizontal.png" alt="" loading="lazy"></span><span class="show__txt"><small>05 · Comunidade de espanhol</small><b>SayHolaAlejandro</b><span>Posts, fotografia e aplicações.</span><span class="show__tags"><i>Posts</i><i>Fotografia</i><i>Aplicações</i></span></span><span class="show__go">Ver case <span class="ar" aria-hidden="true">→</span></span></span>
+        </a>
+        <a class="show" href="products/bochechudo/index.html">
+          <span class="show__frame"><span class="show__bar" aria-hidden="true"><i></i><i></i><i></i><em>Bochechudo</em></span><span class="show__shot"><img src="assets/previews/bochechudo.webp" alt="Abertura do case Bochechudo" loading="lazy" width="1200" height="750"></span></span>
+          <span class="show__info"><span class="show__logo"><img src="products/bochechudo/assets/logo/principal.svg" alt="" loading="lazy"></span><span class="show__txt"><small>06 · Hamburgueria conceitual</small><b>Bochechudo</b><span>Mascote de bochecha cheia, 24 stickers, embalagem e rua.</span><span class="show__tags"><i>Mascote</i><i>Stickers</i><i>Embalagem</i></span></span><span class="show__go">Ver case <span class="ar" aria-hidden="true">→</span></span></span>
+        </a>
+        <a class="show" href="products/estica/index.html">
+          <span class="show__frame"><span class="show__bar" aria-hidden="true"><i></i><i></i><i></i><em>Estica</em></span><span class="show__shot"><img src="assets/previews/estica.webp" alt="Abertura do case Estica" loading="lazy" width="1200" height="750"></span></span>
+          <span class="show__info"><span class="show__logo"><img src="products/estica/assets/logo/principal.svg" alt="" loading="lazy"></span><span class="show__txt"><small>07 · Pizzaria conceitual</small><b>Estica</b><span>Uma fatia de braços elásticos, 24 stickers, caixa e roupa.</span><span class="show__tags"><i>Mascote</i><i>Stickers</i><i>Fotografia</i></span></span><span class="show__go">Ver case <span class="ar" aria-hidden="true">→</span></span></span>
+        </a>
+        <a class="show" href="products/linguarudo/index.html">
+          <span class="show__frame"><span class="show__bar" aria-hidden="true"><i></i><i></i><i></i><em>Linguarudo</em></span><span class="show__shot"><img src="assets/previews/linguarudo.webp" alt="Abertura do case Linguarudo" loading="lazy" width="1200" height="750"></span></span>
+          <span class="show__info"><span class="show__logo"><img src="products/linguarudo/assets/logo/principal.svg" alt="" loading="lazy"></span><span class="show__txt"><small>08 · Pizzaria conceitual</small><b>Linguarudo</b><span>Duas cores e um fofoqueiro com língua de fatia.</span><span class="show__tags"><i>Duas cores</i><i>Personagem</i><i>Stickers</i></span></span><span class="show__go">Ver case <span class="ar" aria-hidden="true">→</span></span></span>
+        </a>
+        <a class="show" href="products/moovi/index.html">
+          <span class="show__frame"><span class="show__bar" aria-hidden="true"><i></i><i></i><i></i><em>Moovi</em></span><span class="show__shot"><img src="assets/previews/moovi.webp" alt="Abertura do case Moovi" loading="lazy" width="1200" height="750"></span></span>
+          <span class="show__info"><span class="show__logo"><img src="products/moovi/logo/moovi-logo.svg" alt="" loading="lazy"></span><span class="show__txt"><small>09 · Roupa de corrida conceitual</small><b>Moovi</b><span>Dois “o” que viram passos, oito cartazes e sete peças.</span><span class="show__tags"><i>Logo</i><i>Cartazes</i><i>Roupa</i></span></span><span class="show__go">Ver case <span class="ar" aria-hidden="true">→</span></span></span>
         </a>
       </div>
     </div>

@@ -1,0 +1,11 @@
+/* Estica: tema do case. Amarelo queijo, tomate e azul-céu chapados, contorno escuro.
+   DynaPuff 700 (logo, títulos e frases) e Onest (texto), as duas SIL OFL. */
+@font-face { font-family: "DynaPuff"; src: url("../typography/fonts/dynapuff-700.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("../typography/fonts/onest-variable.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+:root {
+  --queijo: #FFC814; --tomate: #FF3D14; --ceu: #6EC6FF; --massa: #FFE7B0; --tinta: #1D0F0A;
+  --c-bg: #FFFFFF; --c-surface: #FFF6DE; --c-ink: var(--tinta); --c-ink-2: #4A3A33; --c-ink-3: #6A5850;
+  --c-line: rgba(29, 15, 10, .18); --c-accent: var(--tomate); --c-on-accent: var(--tinta); --c-dark: var(--tinta); --c-on-dark: #FFFFFF; --c-spark: var(--ceu);
+  --b-display: "DynaPuff", "Arial Rounded MT Bold", sans-serif; --b-text: "Onest", system-ui, sans-serif;
+  --f-display: var(--g-display); --f-text: var(--g-text); --display-wght: 700; --display-opsz: auto; --radius: 14px; --fio: 4px solid var(--tinta);
+}
